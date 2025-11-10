@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Events Example</title>
+  <style>
+    #box {
+      width: 150px;
+      height: 150px;
+      background-color: lightblue;
+      text-align: center;
+      line-height: 150px;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>DOM Events in JavaScript</h1>
+
+  <!-- Mouse Events -->
+  <div id="box">Hover / Click</div>
+
+  <!-- Event Listener Example -->
+  <button id="btn">Click Me</button>
+
+  <!-- Keyboard Events -->
+  <input type="text" id="keyboardInput" placeholder="Type something...">
+  <p id="keyOutput"></p>
+
+  <!-- Form Example -->
+  <form id="myForm">
+    <input type="text" name="username" placeholder="Enter Username" required><br><br>
+    <input type="email" name="email" placeholder="Enter Email" required><br><br>
+    <select name="course" id="courseSelect">
+      <option value="JS">JavaScript</option>
+      <option value="Python">Python</option>
+      <option value="Java">Java</option>
+    </select><br><br>
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="formOutput"></p>
+
+  <!-- Link external JS file -->
+  <script src="20.(DOM)Events.js"></script>
+</body>
+</html>
